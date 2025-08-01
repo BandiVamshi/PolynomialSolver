@@ -1,0 +1,6 @@
+For the TestCase1 :
+Output: Constant term (c) = 3
+
+
+For the TestCase2 :
+Output : Constant term (c) = 79836264049851
